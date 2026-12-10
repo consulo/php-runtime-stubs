@@ -119565,6 +119565,15 @@
                 "type": "string|null",
                 "hasDefaultValue": true,
                 "defaultValue": null
+            },
+            {
+                "name": "_keep_headers",
+                "isStatic": false,
+                "isReadonly": false,
+                "accessModifier": "private",
+                "type": "int",
+                "hasDefaultValue": true,
+                "defaultValue": 0
             }
         ],
         "constants": [],
@@ -120792,6 +120801,62 @@
             "\\Throwable",
             "\\Stringable"
         ],
+        "attributes": []
+    },
+    {
+        "_type": "PHPClass",
+        "name": "SodiumCryptoXofShake128State",
+        "id": "\\SodiumCryptoXofShake128State",
+        "isFinal": true,
+        "isReadonly": false,
+        "namespace": "\\",
+        "methods": [],
+        "properties": [],
+        "constants": [],
+        "parentClass": null,
+        "interfaces": [],
+        "attributes": []
+    },
+    {
+        "_type": "PHPClass",
+        "name": "SodiumCryptoXofShake256State",
+        "id": "\\SodiumCryptoXofShake256State",
+        "isFinal": true,
+        "isReadonly": false,
+        "namespace": "\\",
+        "methods": [],
+        "properties": [],
+        "constants": [],
+        "parentClass": null,
+        "interfaces": [],
+        "attributes": []
+    },
+    {
+        "_type": "PHPClass",
+        "name": "SodiumCryptoXofTurboshake128State",
+        "id": "\\SodiumCryptoXofTurboshake128State",
+        "isFinal": true,
+        "isReadonly": false,
+        "namespace": "\\",
+        "methods": [],
+        "properties": [],
+        "constants": [],
+        "parentClass": null,
+        "interfaces": [],
+        "attributes": []
+    },
+    {
+        "_type": "PHPClass",
+        "name": "SodiumCryptoXofTurboshake256State",
+        "id": "\\SodiumCryptoXofTurboshake256State",
+        "isFinal": true,
+        "isReadonly": false,
+        "namespace": "\\",
+        "methods": [],
+        "properties": [],
+        "constants": [],
+        "parentClass": null,
+        "interfaces": [],
         "attributes": []
     },
     {
@@ -124545,7 +124610,7 @@
             },
             {
                 "name": "LIBZIP_VERSION",
-                "value": "1.11.4",
+                "value": "1.12.1",
                 "visibility": "public",
                 "isFinal": false
             },
@@ -197522,7 +197587,7 @@
         "id": "\\sodium_crypto_xof_shake128_init",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "string",
+        "returnType": "SodiumCryptoXofShake128State",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197544,7 +197609,7 @@
         "id": "\\sodium_crypto_xof_shake128_update",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "true",
+        "returnType": "void",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197552,10 +197617,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofShake128State",
                 "defaultValue": null
             },
             {
@@ -197585,10 +197650,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofShake128State",
                 "defaultValue": null
             },
             {
@@ -197643,7 +197708,7 @@
         "id": "\\sodium_crypto_xof_shake256_init",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "string",
+        "returnType": "SodiumCryptoXofShake256State",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197665,7 +197730,7 @@
         "id": "\\sodium_crypto_xof_shake256_update",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "true",
+        "returnType": "void",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197673,10 +197738,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofShake256State",
                 "defaultValue": null
             },
             {
@@ -197706,10 +197771,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofShake256State",
                 "defaultValue": null
             },
             {
@@ -197764,7 +197829,7 @@
         "id": "\\sodium_crypto_xof_turboshake128_init",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "string",
+        "returnType": "SodiumCryptoXofTurboshake128State",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197786,7 +197851,7 @@
         "id": "\\sodium_crypto_xof_turboshake128_update",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "true",
+        "returnType": "void",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197794,10 +197859,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofTurboshake128State",
                 "defaultValue": null
             },
             {
@@ -197827,10 +197892,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofTurboshake128State",
                 "defaultValue": null
             },
             {
@@ -197885,7 +197950,7 @@
         "id": "\\sodium_crypto_xof_turboshake256_init",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "string",
+        "returnType": "SodiumCryptoXofTurboshake256State",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197907,7 +197972,7 @@
         "id": "\\sodium_crypto_xof_turboshake256_update",
         "namespace": "\\",
         "isDeprecated": false,
-        "returnType": "true",
+        "returnType": "void",
         "hasTentativeReturnType": false,
         "parameters": [
             {
@@ -197915,10 +197980,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofTurboshake256State",
                 "defaultValue": null
             },
             {
@@ -197948,10 +198013,10 @@
                 "position": 0,
                 "isOptional": false,
                 "isVariadic": false,
-                "isPassedByReference": true,
+                "isPassedByReference": false,
                 "isDeprecated": false,
                 "hasDefaultValue": false,
-                "type": "string",
+                "type": "SodiumCryptoXofTurboshake256State",
                 "defaultValue": null
             },
             {
@@ -200027,7 +200092,7 @@
         "_type": "PHPConstant",
         "name": "PHP_VERSION",
         "id": "\\PHP_VERSION",
-        "value": "8.6.0RC3",
+        "value": "8.6.0",
         "namespace": "\\"
     },
     {
@@ -200055,7 +200120,7 @@
         "_type": "PHPConstant",
         "name": "PHP_EXTRA_VERSION",
         "id": "\\PHP_EXTRA_VERSION",
-        "value": "RC3",
+        "value": "",
         "namespace": "\\"
     },
     {
@@ -200069,7 +200134,7 @@
         "_type": "PHPConstant",
         "name": "PHP_BUILD_DATE",
         "id": "\\PHP_BUILD_DATE",
-        "value": "Oct  9 2026 00:14:23",
+        "value": "Dec  8 2026 01:02:21",
         "namespace": "\\"
     },
     {
@@ -200125,14 +200190,14 @@
         "_type": "PHPConstant",
         "name": "PEAR_EXTENSION_DIR",
         "id": "\\PEAR_EXTENSION_DIR",
-        "value": "/usr/local/lib/php/extensions/no-debug-zts-20260924",
+        "value": "/usr/local/lib/php/extensions/no-debug-zts-20261112",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "PHP_EXTENSION_DIR",
         "id": "\\PHP_EXTENSION_DIR",
-        "value": "/usr/local/lib/php/extensions/no-debug-zts-20260924",
+        "value": "/usr/local/lib/php/extensions/no-debug-zts-20261112",
         "namespace": "\\"
     },
     {
@@ -200615,14 +200680,14 @@
         "_type": "PHPConstant",
         "name": "OPENSSL_VERSION_TEXT",
         "id": "\\OPENSSL_VERSION_TEXT",
-        "value": "OpenSSL 3.5.9 29 Sep 2026",
+        "value": "OpenSSL 3.5.10 1 Dec 2026",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "OPENSSL_VERSION_NUMBER",
         "id": "\\OPENSSL_VERSION_NUMBER",
-        "value": 810549392,
+        "value": 810549408,
         "namespace": "\\"
     },
     {
@@ -201455,14 +201520,14 @@
         "_type": "PHPConstant",
         "name": "ZLIB_VERSION",
         "id": "\\ZLIB_VERSION",
-        "value": "1.3.2",
+        "value": "1.4",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "ZLIB_VERNUM",
         "id": "\\ZLIB_VERNUM",
-        "value": 4896,
+        "value": 5120,
         "namespace": "\\"
     },
     {
@@ -213306,14 +213371,14 @@
         "_type": "PHPConstant",
         "name": "INTL_ICU_VERSION",
         "id": "\\INTL_ICU_VERSION",
-        "value": "78.1",
+        "value": "78.3",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "INTL_ICU_DATA_VERSION",
         "id": "\\INTL_ICU_DATA_VERSION",
-        "value": "78.1",
+        "value": "78.3",
         "namespace": "\\"
     },
     {
@@ -217219,14 +217284,14 @@
         "_type": "PHPConstant",
         "name": "PGSQL_LIBPQ_VERSION",
         "id": "\\PGSQL_LIBPQ_VERSION",
-        "value": "18.6",
+        "value": "19.0",
         "namespace": "\\"
     },
     {
         "_type": "PHPConstant",
         "name": "PGSQL_LIBPQ_VERSION_STR",
         "id": "\\PGSQL_LIBPQ_VERSION_STR",
-        "value": "18.6",
+        "value": "19.0",
         "namespace": "\\"
     },
     {
